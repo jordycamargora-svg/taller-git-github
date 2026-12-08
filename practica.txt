@@ -1,0 +1,5 @@
+Mi primera práctica con Git y GitHub.
+Nombre: Edwin Jordy Camargo Ramirez
+Curso: Aplicaciones Open Source
+Fecha: 8 de diciembre de 2026
+Estoy aprendiendo a usar control de versiones.
